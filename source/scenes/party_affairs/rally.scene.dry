@@ -16,7 +16,7 @@ The Anti-Democratic and Lampist forces have disrupted our rally!
 - @cancel: Cancel the rally.
 
 @police_protect
-view-if: kcp_in_goverment
+view-if: kcp_in_government
 on-arrival: police_protect_success = reichswehr_strength - sa_militancy*sa_strength;
 go-to: police_protect_win if police_protect_success >= 0; police_protect_lose if police_protect_success < 0
 

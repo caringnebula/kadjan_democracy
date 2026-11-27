@@ -21,4 +21,4 @@ We allow many former Unitarists leave the dying party boosting out electoral pro
 
 @vote_no
 on-arrival: up_relation += 10
-chose-if: we_wont_do_this = 0
+choose-if: we_wont_do_this = 0
