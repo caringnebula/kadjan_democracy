@@ -3,7 +3,7 @@ new-page: true
 is-card: true
 card-image: img/kcp_trans.png
 frequency: 25
-view-if: kcp_in_government == 1 and chancellor_party == "KCP" and homosexual_rights_timer == 0 and homosexual_rights < 3
+view-if: kcp_in_government == 1 and chancellor_party == "KCP" and homosexual_rights_timer == 0 
 on-arrival: homosexual_rights_timer += 11; month_actions += 1
 tags: govt_affairs, cabinet
 
